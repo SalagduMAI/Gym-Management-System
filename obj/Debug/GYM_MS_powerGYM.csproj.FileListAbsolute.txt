@@ -1,0 +1,46 @@
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\GYM_MS_powerGYM.exe.config
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\GYM_MS_powerGYM.exe
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\GYM_MS_powerGYM.pdb
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\Guna.UI2.dll
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.csproj.AssemblyReference.cache
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Login.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Properties.Resources.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.csproj.GenerateResource.cache
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.csproj.CoreCompileInputs.cache
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_p.1B8A0890.Up2Date
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.exe
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.pdb
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Welcome.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Dashboard.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Billing.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Members.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Classes.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Coaches.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Report.resources
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\BouncyCastle.Cryptography.dll
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\itextsharp.dll
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\BouncyCastle.Cryptography.xml
+E:\SLIATE_HNDIT\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\itextsharp.xml
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\GYM_MS_powerGYM.exe.config
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\GYM_MS_powerGYM.exe
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\GYM_MS_powerGYM.pdb
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\BouncyCastle.Cryptography.dll
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\Guna.UI2.dll
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\itextsharp.dll
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\BouncyCastle.Cryptography.xml
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\bin\Debug\itextsharp.xml
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.csproj.AssemblyReference.cache
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Dashboard.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Login.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Properties.Resources.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Billing.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Classes.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Coaches.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Members.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.UserControls.Report.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.Welcome.resources
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.csproj.GenerateResource.cache
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.csproj.CoreCompileInputs.cache
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_p.1B8A0890.Up2Date
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.exe
+E:\SLIATE_HNDIT\1st Semester\IT1052__ICT Project\GYM Management System\GYM_MS_powerGYM\GYM_MS_powerGYM\obj\Debug\GYM_MS_powerGYM.pdb
